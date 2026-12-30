@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lekounda Kendrick | Statisticien et Data Analyst</title>
+<meta name="description" content="Portfolio de Lekounda Kendrick : statistique appliquée, analyse de données et consultation.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--noir:#000;--fond:#0d0b07;--or:#d4af37;--clair:#f6e3a1;--texte:#ece8dc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--noir);color:var(--texte);font:400 1.05rem/1.7 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,serif;line-height:1.15}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);background:linear-gradient(100deg,var(--or),var(--clair),var(--or));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);color:var(--or);margin-bottom:1.2rem}
+h3{color:var(--clair);font-size:1.3rem;margin-bottom:.4rem}
+a{color:var(--clair)} :focus-visible{outline:2px solid var(--clair);outline-offset:3px}
+nav{position:fixed;inset:0 0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem;padding:.9rem;background:#000d;border-bottom:1px solid #d4af3744;z-index:5}
+nav a{text-decoration:none;color:var(--texte)} nav a:hover,nav a.ici{color:var(--or)}
+header{min-height:100vh;position:relative;display:grid;align-content:center;padding:5rem 7vw}
+canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+.intro{position:relative;max-width:40rem;pointer-events:none}
+.intro>*{pointer-events:auto}
+.photo{width:140px;height:140px;border-radius:50%;border:2px solid var(--or);display:grid;place-items:center;overflow:hidden;font:700 2.4rem "Bodoni Moda",serif;color:var(--or);background:var(--fond);margin-bottom:1.2rem}
+.photo img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;margin:1.4rem .8rem 0 0;padding:.7rem 1.4rem;border:1px solid var(--or);text-decoration:none;transition:.25s}
+.btn:hover{background:var(--or);color:#000}
+section{padding:6rem 7vw;max-width:1200px;margin:auto}
+p{max-width:68ch}
+.etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:#d4af3755;margin:2rem 0;counter-reset:e}
+.etapes article{background:var(--fond);padding:1.6rem;counter-increment:e;transition:transform .2s;transform-style:preserve-3d}
+.etapes article::before{content:counter(e);font:700 2rem "Bodoni Moda",serif;color:var(--or)}
+.chiffres{display:flex;flex-wrap:wrap;gap:3rem;margin:2rem 0}
+.chiffres b{display:block;font:700 3.2rem "Bodoni Moda",serif;color:var(--or)}
+.liste{border-top:1px solid #d4af3755}
+details{border-bottom:1px solid #d4af3755;padding:1.1rem 0}
+summary{cursor:pointer;font:500 1.35rem "Bodoni Moda",serif;color:var(--clair)}
+details p{margin-top:.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:.7rem}
+.tags span{border:1px solid #d4af3788;padding:.35rem .9rem}
+footer{text-align:center;padding:3rem 1rem;border-top:1px solid #d4af3744}
+</style>
+</head>
+<body>
+<nav>
+<a href="#accueil">Accueil</a><a href="#projet">Projet phare</a><a href="#autres">Autres projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a>
+</nav>
+
+<header id="accueil">
+<canvas aria-label="Nuage de points en 3D formant une courbe de Gauss, à faire tourner"></canvas>
+<div class="intro">
+<div class="photo" id="photo">LK</div>
+<h1>Lekounda Kendrick</h1>
+<p>Statisticien, Data Analyst et consultant statistique freelance au Gabon. Je transforme des données incomplètes ou incohérentes en informations utiles à la décision.</p>
+<a class="btn" href="#projet">Voir mon projet</a><a class="btn" href="#contact">Me contacter</a>
+</div>
+</header>
+
+<section id="projet">
+<h2>Suivi statistique du secteur hôtelier</h2>
+<p>Mission liée au ministère du Tourisme. La demande était d’analyser des données d’hôtels. Face aux informations manquantes et aux incohérences, j’ai élargi le travail à leur collecte et à leur organisation.</p>
+<div class="etapes">
+<article><h3>Auditer</h3><p>Valeurs manquantes, doublons, nuitées, tarifs, charges et capacité : repérer ce qui doit être vérifié.</p></article>
+<article><h3>Analyser</h3><p>Avec R : indicateurs hôteliers, corrélations, khi-deux, comparaisons de groupes, régressions et graphiques.</p></article>
+<article><h3>Collecter</h3><p>Fiche annuelle et formulaire KoboToolbox avec réponses obligatoires et contrôles de saisie.</p></article>
+<article><h3>Structurer</h3><p>Outil HTML et JavaScript qui transforme un export très large en tableaux d’une ligne par observation.</p></article>
+</div>
+<div class="chiffres">
+<div><b data-n="3">3</b>établissements audités</div>
+<div><b data-n="8">8</b>graphiques produits</div>
+<div><b data-n="500">500</b>hôtels simulés pour le test de charge</div>
+</div>
+<p>État : analyse exploratoire réalisée ; formulaire et convertisseur au stade de prototype, testés avec des données d’essai ; validation institutionnelle en attente. Code produit avec l’assistance d’une IA. Les données des établissements sont confidentielles.</p>
+</section>
+
+<section id="autres">
+<h2>Autres projets</h2>
+<div class="liste">
+<details open><summary>DATA FORMATION K</summary><p>Plateforme d’apprentissage de Python, R, Excel et Power BI, conçue avec Google AI Studio. En développement.</p></details>
+<details><summary>Cours de Python avancé</summary><p>Cours sur NumPy et pandas pour la deuxième année de statistique, relié à des problèmes concrets.</p></details>
+</div>
+</section>
+
+<section id="competences">
+<h2>Compétences et services</h2>
+<div class="tags"><span>Statistique descriptive et inférentielle</span><span>Probabilités</span><span>Enquêtes</span><span>R</span><span>Python</span><span>Excel</span><span>KoboToolbox</span><span>Power BI</span><span>Git et GitHub</span></div>
+<p style="margin-top:2rem">J’accompagne l’analyse d’enquêtes, le traitement de données, les tableaux de bord, les rapports interprétés et l’initiation aux outils d’analyse. En formation : DUT Statistique, Probabilités et Actuariat.</p>
+</section>
+
+<section id="contact">
+<h2>Travaillons ensemble</h2>
+<p id="liens">Coordonnées bientôt disponibles.</p>
+</section>
+<footer>Lekounda Kendrick, Gabon</footer>
+
+<script>
+// ===== À REMPLIR =====
+const CONFIG = {
+  photo: "img/photo.jpg",   // votre photo
+  email: "",                // ex. "nom@exemple.com"
+  linkedin: "",             // adresse complète https://...
+  github: ""                // adresse complète https://...
+};
+// =====================
+const img = new Image();
+img.onload = () => document.getElementById("photo").replaceChildren(img);
+img.alt = "Photo de Lekounda Kendrick"; img.src = CONFIG.photo;
+
+const liens = [["E-mail", CONFIG.email && "mailto:" + CONFIG.email], ["LinkedIn", CONFIG.linkedin], ["GitHub", CONFIG.github]].filter(l => l[1]);
+if (liens.length) document.getElementById("liens").replaceChildren(...liens.map(([t, u]) => {
+  const a = document.createElement("a"); a.className = "btn"; a.href = u; a.textContent = t; return a; }));
+
+const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Courbe de Gauss en 3D
+const c = document.querySelector("canvas"), x = c.getContext("2d");
+let W, H, angle = 0.6, tire = null;
+const pts = [];
+for (let i = -20; i <= 20; i++) for (let j = -20; j <= 20; j++) {
+  const a = i / 7, b = j / 7; pts.push([a, Math.exp(-(a * a + b * b) / 1.6) * 2, b]); }
+function taille() { W = c.width = c.clientWidth; H = c.height = c.clientHeight; dessine(); }
+function dessine() {
+  x.clearRect(0, 0, W, H);
+  const large = W > 800, e = Math.min(W, H) / (large ? 7 : 8), cx = large ? W * .72 : W / 2, cy = large ? H * .62 : H * .8;
+  const cos = Math.cos(angle), sin = Math.sin(angle);
+  for (const [a, h, b] of pts) {
+    const X = a * cos - b * sin, Z = a * sin + b * cos, p = 9 / (9 + Z);
+    x.fillStyle = `hsla(46,70%,${40 + h * 22}%,${large ? .9 : .35})`;
+    x.beginPath(); x.arc(cx + X * e * p, cy - (h * 1.4 - Z * .35) * e * p, 1.7 * p, 0, 7); x.fill();
+  }
+}
+addEventListener("resize", taille); taille();
+c.onpointerdown = e => { tire = e.clientX; c.setPointerCapture(e.pointerId); };
+c.onpointermove = e => { if (tire !== null) { angle += (e.clientX - tire) / 200; tire = e.clientX; dessine(); } };
+c.onpointerup = c.onpointercancel = () => tire = null;
+if (!calme) (function tourne() { if (tire === null && scrollY < H) { angle += .003; dessine(); } requestAnimationFrame(tourne); })();
+
+// Relief au survol
+if (!calme) document.querySelectorAll(".etapes article").forEach(el => {
+  el.onmousemove = e => { const r = el.getBoundingClientRect();
+    el.style.transform = `perspective(600px) rotateY(${((e.clientX - r.left) / r.width - .5) * 10}deg) rotateX(${(.5 - (e.clientY - r.top) / r.height) * 10}deg)`; };
+  el.onmouseleave = () => el.style.transform = "";
+});
+
+// Menu actif
+const menu = [...document.querySelectorAll("nav a")];
+const vue = new IntersectionObserver(l => l.forEach(s => { if (s.isIntersecting)
+  menu.forEach(a => a.classList.toggle("ici", a.hash === "#" + s.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("header,section").forEach(s => vue.observe(s));
+</script>
+</body>
+</html>
